@@ -3,7 +3,7 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/enjale/enjale/refs/heads/stats-output/stats.svg" height="195" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/enjale/enjale/refs%2Fheads%2Fstats-output/stats.svg" height="195" alt="stats graph"  />
   <img src="https://raw.githubusercontent.com/enjale/enjale/refs/heads/languages-output/languages.svg" height="140" alt="languages graph"  />
 </div>
 
