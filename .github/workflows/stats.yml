@@ -29,6 +29,7 @@ jobs:
             --data-urlencode 'show_icons=true' \
             --data-urlencode 'include_all_commits=true' \
             --data-urlencode 'theme=dracula' \
+            --data-urlencode "refresh=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" \
             --output dist/stats.svg
 
           python3 - <<'PY'
